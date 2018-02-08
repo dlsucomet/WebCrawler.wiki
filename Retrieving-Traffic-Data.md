@@ -7,6 +7,7 @@ To retrieve traffic, we can export them into a csv file and push them to the rep
 3. Use the `COPY` command format below to export a specific set of data into CSV format
 4. Enter `\q` to exit the psql console
 5. Push the CSV data to the repository**
+
 **(You may use a new repository if retrieving big amounts of data such as '2017 traffic data', but I suggest to break it down by month to lessen the download time)
 
 ## Extract specific month and year
