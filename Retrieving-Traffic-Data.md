@@ -3,8 +3,8 @@ To retrieve traffic, we can export them into a csv file and push them to the rep
 # Extract from console
 
 1. Access the server (How to access server [here](https://github.com/dlsucomet/WebCrawler/wiki/Accessing-the-server))
-2. Type into the console 'psql mmda_traffic'
-3. Use the COPY command format below to export a specific set of data into CSV format
+2. Type into the console the following command `psql mmda_traffic`
+3. Use the `COPY` command format below to export a specific set of data into CSV format
 4. Enter `\q` to exit the psql console
 5. Push the CSV data to the repository
 
